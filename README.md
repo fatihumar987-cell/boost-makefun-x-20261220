@@ -1,5 +1,9 @@
 # A make.fun boost-posts starter
 
+[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261220-2000.svg)](https://make.fun/bounty/boost-x-daily-20261220-2000)
+[![Bounty rank](https://make.fun/badge/boost-x-daily-20261220-2000/fatihumar987-cell/boost-makefun-x-20261220/rank.svg)](https://make.fun/bounty/boost-x-daily-20261220-2000/leaderboard)
+[![Bounty reward](https://make.fun/badge/boost-x-daily-20261220-2000/fatihumar987-cell/boost-makefun-x-20261220/reward.svg)](https://make.fun/bounty/boost-x-daily-20261220-2000)
+
 A working entry for one of make.fun's bounties for boosting make.fun's newest posts on X: you make up to 4 posts of
 your own on X, each one a quote of, or a direct reply to, a different one of make.fun's newest posts on
 x.com/makefunai, all from one public account, you like each make.fun post you answer from that same account, and this
